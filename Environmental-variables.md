@@ -9,7 +9,7 @@
 | `RECITER_DB_PASSWORD` |  | reciterdb password |
 | `RECITER_DB_HOST` |  | reciterdb hostname, e.g., reciterdbmysql.absfse421.us-east-1.rds.amazonaws.com |
 | `RECITER_DB_PORT` |  | reciterdb port, e.g., "3306" |
-| `NEXT_PUBLIC_LOGIN_PROVIDER` | yes | Options are "SAML" or nothing. If "SAML" is input, authenticating users are directed to the SAML identity provider. If not, user are directed to login directly at "/login". |
+| `NEXT_PUBLIC_LOGIN_PROVIDER` | yes | Options are "SAML" or nothing. If "SAML" is input, authenticating users are directed to the SAML identity provider. If not, the user is directed to login directly at Publication Manager's native login at "/login". |
 | `SMTP_HOST_NAME` | yes | host name of SMTP server, e.g., email1234-smtp.us-east-1.amazonaws.com |
 | `SMTP_USER` | yes | notifying users of new publications |
 | `SMTP_PASSWORD` | yes | notifying users of new publications |
